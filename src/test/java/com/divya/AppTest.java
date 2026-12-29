@@ -7,6 +7,6 @@ class AppTest {
 
     @Test
     void greetsByName() {
-        assertEquals("Hello, Divya!", App.greet("Divya"));
+        assertEquals("Welcome, Divya!", App.greet("Divya"));
     }
 }
